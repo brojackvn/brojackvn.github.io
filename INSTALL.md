@@ -1,19 +1,19 @@
 # Table of Contents
 
-- [Installing and Deploying](#installing-and-deploying)
-    - [Recommended Approach](#recommended-approach)
-    - [Local Setup on Windows](#local-setup-on-windows)
-    - [Local Setup using Docker (Recommended)](#local-setup-using-docker-recommended)
-        - [Build your own docker image](#build-your-own-docker-image)
-    - [Local Setup (Legacy)](#local-setup-legacy)
-    - [Deployment](#deployment)
-        - [For personal and organization webpages](#for-personal-and-organization-webpages)
-        - [For project pages](#for-project-pages)
-        - [Enabling automatic deployment](#enabling-automatic-deployment)
-        - [Manual deployment to GitHub Pages](#manual-deployment-to-github-pages)
-        - [Deployment to another hosting server (non GitHub Pages)](#deployment-to-another-hosting-server-non-github-pages)
-        - [Deployment to a separate repository (advanced users only)](#deployment-to-a-separate-repository-advanced-users-only)
-    - [Upgrading from a previous version](#upgrading-from-a-previous-version)
+-   [Installing and Deploying](#installing-and-deploying)
+    -   [Recommended Approach](#recommended-approach)
+    -   [Local Setup on Windows](#local-setup-on-windows)
+    -   [Local Setup using Docker (Recommended)](#local-setup-using-docker-recommended)
+        -   [Build your own docker image](#build-your-own-docker-image)
+    -   [Local Setup (Legacy)](#local-setup-legacy)
+    -   [Deployment](#deployment)
+        -   [For personal and organization webpages](#for-personal-and-organization-webpages)
+        -   [For project pages](#for-project-pages)
+        -   [Enabling automatic deployment](#enabling-automatic-deployment)
+        -   [Manual deployment to GitHub Pages](#manual-deployment-to-github-pages)
+        -   [Deployment to another hosting server (non GitHub Pages)](#deployment-to-another-hosting-server-non-github-pages)
+        -   [Deployment to a separate repository (advanced users only)](#deployment-to-a-separate-repository-advanced-users-only)
+    -   [Upgrading from a previous version](#upgrading-from-a-previous-version)
 
 # Installing and Deploying
 
@@ -47,8 +47,8 @@ Using Docker to install Jekyll and Ruby dependencies is the easiest way.
 
 You need to take the following steps to get `al-folio` up and running on your local machine:
 
-- First, install [docker](https://docs.docker.com/get-docker/) and [docker-compose](https://docs.docker.com/compose/install/).
-- Finally, run the following command that will pull the latest pre-built image from DockerHub and will run your website.
+-   First, install [docker](https://docs.docker.com/get-docker/) and [docker-compose](https://docs.docker.com/compose/install/).
+-   Finally, run the following command that will pull the latest pre-built image from DockerHub and will run your website.
 
 ```bash
 $ docker compose pull

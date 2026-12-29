@@ -192,38 +192,38 @@ Run the test yourself: [Google Lighthouse PageSpeed Insights](https://pagespeed.
 
 ## Table Of Contents
 
-- [al-folio](#al-folio)
-    - [User community](#user-community)
-    - [Lighthouse PageSpeed Insights](#lighthouse-pagespeed-insights)
-        - [Desktop](#desktop)
-        - [Mobile](#mobile)
-    - [Table Of Contents](#table-of-contents)
-    - [Getting started](#getting-started)
-    - [Installing](#installing)
-    - [Customizing](#customizing)
-    - [Features](#features)
-        - [Light/Dark Mode](#lightdark-mode)
-        - [CV](#cv)
-        - [People](#people)
-        - [Publications](#publications)
-        - [Collections](#collections)
-        - [Layouts](#layouts)
-            - [The iconic style of Distill](#the-iconic-style-of-distill)
-            - [Full support for math \& code](#full-support-for-math--code)
-            - [Photos, Audio, Video and more](#photos-audio-video-and-more)
-        - [Other features](#other-features)
-            - [GitHub's repositories and user stats](#githubs-repositories-and-user-stats)
-            - [Theming](#theming)
-            - [Social media previews](#social-media-previews)
-            - [Atom (RSS-like) Feed](#atom-rss-like-feed)
-            - [Related posts](#related-posts)
-            - [Code quality checks](#code-quality-checks)
-    - [FAQ](#faq)
-    - [Contributing](#contributing)
-        - [Maintainers](#maintainers)
-        - [All Contributors](#all-contributors)
-    - [Star History](#star-history)
-    - [License](#license)
+-   [al-folio](#al-folio)
+    -   [User community](#user-community)
+    -   [Lighthouse PageSpeed Insights](#lighthouse-pagespeed-insights)
+        -   [Desktop](#desktop)
+        -   [Mobile](#mobile)
+    -   [Table Of Contents](#table-of-contents)
+    -   [Getting started](#getting-started)
+    -   [Installing](#installing)
+    -   [Customizing](#customizing)
+    -   [Features](#features)
+        -   [Light/Dark Mode](#lightdark-mode)
+        -   [CV](#cv)
+        -   [People](#people)
+        -   [Publications](#publications)
+        -   [Collections](#collections)
+        -   [Layouts](#layouts)
+            -   [The iconic style of Distill](#the-iconic-style-of-distill)
+            -   [Full support for math \& code](#full-support-for-math--code)
+            -   [Photos, Audio, Video and more](#photos-audio-video-and-more)
+        -   [Other features](#other-features)
+            -   [GitHub's repositories and user stats](#githubs-repositories-and-user-stats)
+            -   [Theming](#theming)
+            -   [Social media previews](#social-media-previews)
+            -   [Atom (RSS-like) Feed](#atom-rss-like-feed)
+            -   [Related posts](#related-posts)
+            -   [Code quality checks](#code-quality-checks)
+    -   [FAQ](#faq)
+    -   [Contributing](#contributing)
+        -   [Maintainers](#maintainers)
+        -   [All Contributors](#all-contributors)
+    -   [Star History](#star-history)
+    -   [License](#license)
 
 ## Getting started
 
@@ -400,9 +400,9 @@ By default, there will be a related posts section on the bottom of the blog post
 
 Currently, we run some checks to ensure that the code quality and generated site are good. The checks are done using GitHub Actions and the following tools:
 
-- [Prettier](https://prettier.io/) - check if the formatting of the code follows the style guide
-- [lychee](https://lychee.cli.rs/) - check for broken links
-- [Axe](https://github.com/dequelabs/axe-core) (need to run manually) - do some accessibility testing
+-   [Prettier](https://prettier.io/) - check if the formatting of the code follows the style guide
+-   [lychee](https://lychee.cli.rs/) - check for broken links
+-   [Axe](https://github.com/dequelabs/axe-core) (need to run manually) - do some accessibility testing
 
 We decided to keep `Axe` runs manual because fixing the issues are not straightforward and might be hard for people without web development knowledge.
 
